@@ -1,0 +1,6 @@
+.env
+data/*.csv
+data/*_raw*
+__pycache__/
+olostep_3_day_gtm_roadmap 20 nov.md
+olostep_3_day_gtm_roadmap 22 NOV.md
