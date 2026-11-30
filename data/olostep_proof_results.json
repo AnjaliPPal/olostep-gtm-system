@@ -1,0 +1,144 @@
+{
+  "run_timestamp_utc": "2026-11-29T23:47:16.981530+00:00",
+  "mode": "batch",
+  "total_accounts": 42,
+  "crm_eligible_accounts": 29,
+  "routing_breakdown": {
+    "Email + LinkedIn": 23,
+    "Skip (Disqualified)": 12,
+    "LinkedIn DM Only": 6,
+    "Needs Manual Domain Review": 1
+  },
+  "routing_issues_dead_letter": [
+    {
+      "company_name": "Newtson Industries",
+      "reason": "missing_or_unverified_domain",
+      "clean_domain": "newtson-industries.unverified"
+    }
+  ],
+  "batch_results": {
+    "batch_id": "batch_7xkefgd4zj7x",
+    "completed_count": 13,
+    "failed_count": 0,
+    "completed": [
+      {
+        "retrieve_id": "7xkefgd4zj7x_daptic.com",
+        "size_exceeded": false,
+        "content_source": "inline",
+        "markdown_chars": 5525,
+        "markdown_preview": "Daptic announces $22M funding to bring compliance into product development. [Learn More ](https://www.daptic.com/resource/daptic-raises-22m-from-canvas-ventures-ia-ventures-8vc-and-others-to-bring-compliance-into-product-development/)  [Daptic](https://www.daptic.com/) Menu  - [Platform](https://www.daptic.com/platform/) - [Customers](https://www.daptic.com/customers/) - [Resources](https://www.da",
+        "custom_id": "daptic.com",
+        "url": "https://www.daptic.com"
+      },
+      {
+        "retrieve_id": "7xkefgd4zj7x_maincode.com",
+        "size_exceeded": false,
+        "content_source": "inline",
+        "markdown_chars": 13834,
+        "markdown_preview": "[Matilda is out of beta\u2192\u2192](https://matilda.com/)  [Maincode home](/)  - [Matilda](/matilda) [research melbourne in depth **abs.gov.au****vic.gov.au** **\u203a**build a pixel shooter game Create project + game file Implement core game loop Add pixel-art rendering **const** client = **new** Matilda({ baseUrl }) **await** client.chat.create({ input }) // served onshore, Melbourne Name your organisation Ch",
+        "custom_id": "maincode.com",
+        "url": "https://maincode.com"
+      },
+      {
+        "retrieve_id": "7xkefgd4zj7x_usethirdchair.com",
+        "size_exceeded": false,
+        "content_source": "inline",
+        "markdown_chars": 14462,
+        "markdown_preview": "![Revisit consent button](https://cdn-cookieyes.com/assets/images/revisit.svg)  We value your privacy  *When you visit or log in to our website, cookies and similar technologies may be used by our online data partners or vendors to associate these activities with other personal information they or others have about you, including by association with your email or online profiles. We (or service pr",
+        "custom_id": "usethirdchair.com",
+        "url": "https://usethirdchair.com"
+      },
+      {
+        "retrieve_id": "7xkefgd4zj7x_sixtyfour.ai",
+        "size_exceeded": false,
+        "content_source": "inline",
+        "markdown_chars": 10913,
+        "markdown_preview": "We beat Exa, Parallel and Grok to rank #1 on people research We beat Exa, Parallel and Grok [Read the benchmark ](/recon-benchmark)  [](/)  ProductProduct  [Research APIsResearch APIs](/solutions/research-api) [AtlasAtlas](/atlas) [LatticeLatticeBeta](/lattice) [DocumentationDocumentation](https://docs.sixtyfour.ai/introduction)  SolutionsSolutions  [Financial CrimeFinancial Crime](/solutions/fina",
+        "custom_id": "sixtyfour.ai",
+        "url": "https://www.sixtyfour.ai"
+      },
+      {
+        "retrieve_id": "7xkefgd4zj7x_unvelar.com",
+        "size_exceeded": false,
+        "content_source": "inline",
+        "markdown_chars": 13327,
+        "markdown_preview": "[![](/logo/logo.svg)Unvelar](/)  [For brands](/) [For law firms](/for-firms)  [FAQ](/#faq) [Sign in](/login) [Start scan](/monitor/start)  Brand protection for in-house teams  # Stop waiting for your next brand protection report.  See every copy of your products as it appears on 250+ platforms. Change what you monitor whenever you want. Fixed price, monthly plans, no surprises.  Start a free pilot",
+        "custom_id": "unvelar.com",
+        "url": "https://unvelar.com"
+      },
+      {
+        "retrieve_id": "7xkefgd4zj7x_varg.ai",
+        "size_exceeded": false,
+        "content_source": "inline",
+        "markdown_chars": 14470,
+        "markdown_preview": "varg \u2013 AI video generator and API: Kling, Veo, Seedance  [](/)  Log inCreate project  [Introducing \u201cHow To\u201d \u2014 make any video with AI agents](https://varg.ai/how-to) ------------------------------------------------------------------------------  2,000+ AI video skills, tutorials and prompts for Claude Code, Codex and Grok.  [Brief \u2192 finished ad](/login?redirect=%2Fdashboard%2Fagent) ---------------",
+        "custom_id": "varg.ai",
+        "url": "https://varg.ai"
+      },
+      {
+        "retrieve_id": "7xkefgd4zj7x_trycomp.ai",
+        "size_exceeded": false,
+        "content_source": "inline",
+        "markdown_chars": 10427,
+        "markdown_preview": "AI Compliance Software for SOC 2, ISO 27001 & HIPAA | Comp AI  [Comp AI raises $34M Series A.Read the story in TechCrunch. (opens in a new tab)](https://techcrunch.com/2026/09/17/comp-ai-sets-eyes-on-a-continiously-agentic-future-for-security-and-complaince/)  4.9/5  Compliance that helps you close deals. ======================================  SOC 2, ISO 27001, HIPAA, and GDPR - automated with 58",
+        "custom_id": "trycomp.ai",
+        "url": "https://www.trycomp.ai"
+      },
+      {
+        "retrieve_id": "7xkefgd4zj7x_mavenagi.com",
+        "size_exceeded": false,
+        "content_source": "inline",
+        "markdown_chars": 16966,
+        "markdown_preview": "Maven AGI | \u9762\u5411\u5ba2\u6237\u4f53\u9a8c\uff08CX\uff09\u7684\u4f01\u4e1a\u7ea7 AI \u667a\u80fd\u4f53\u5e73\u53f0  [\u8df3\u81f3\u6b63\u6587](#main)  Maven AGI \u5165\u9009 The Agentic List 2026\uff0c\u662f CX Agents \u7c7b\u522b\u4e2d\u4e0a\u699c\u7684 9 \u5bb6\u516c\u53f8\u4e4b\u4e00\u5165\u9009 The Agentic List 2026[\u4e86\u89e3\u66f4\u591a](/zh-cn/resources/the-agentic-list-2026)  [![Maven AGI](/_next/image?url=%2Fbrand%2Fmaven-logo.svg&w=384&q=75&dpl=dpl_7G4jfuMB8Rxjzk8rJi9iJi5gPTSH)](/zh-cn)  [](/zh-cn/search \"\u641c\u7d22\")  \u7b80  \u4e0e Maven \u5bf9\u8bdd[\u767b\u5f55](https://app.mavenagi.com/)[\u6f14\u793a\u9884\u7ea6\u6f14\u793a](/zh-cn/demo)  \u5ba2\u6237\u771f\u6b63\u613f\u610f\u4e0e\u4e4b",
+        "custom_id": "mavenagi.com",
+        "url": "https://www.mavenagi.com"
+      },
+      {
+        "retrieve_id": "7xkefgd4zj7x_avra.ai",
+        "size_exceeded": false,
+        "content_source": "inline",
+        "markdown_chars": 13472,
+        "markdown_preview": "Avra | Relational Foundation Model  [](/)  [Sign in](https://app.avra.ai)[Talk to sales](/contact)  [LLMs vs. RFM: why ChatGPT can't predict your customer's next movePlatform](/blog/llm-vs-rfm-why-chatgpt-cant-predict-your-customers-next-move)  Make your most critical   decisions predictive. ===============================================  Avra predicts business outcomes from your connected data. ",
+        "custom_id": "avra.ai",
+        "url": "https://avra.ai"
+      },
+      {
+        "retrieve_id": "7xkefgd4zj7x_baseoperations.com",
+        "size_exceeded": false,
+        "content_source": "inline",
+        "markdown_chars": 28703,
+        "markdown_preview": "Base Operations | Street-Level Threat Intelligence for Corporate Security       Select Experience:  [  CSO/VP  ](#experience)[  Security Director  ](#experience)[  Analyst  ](#experience)  Transform security from cost center to strategic advantage.  Get the data-driven foundation you need to justify investments, benchmark risk across your global footprint, and show how security enables business gr",
+        "custom_id": "baseoperations.com",
+        "url": "https://www.baseoperations.com"
+      },
+      {
+        "retrieve_id": "7xkefgd4zj7x_peec.ai",
+        "size_exceeded": false,
+        "content_source": "inline",
+        "markdown_chars": 24571,
+        "markdown_preview": "Peec AI - AI Search Platform for Marketing Teams  [Primary Sources Q3. What 700 marketers say about AI search. Get the reportPrimary Sources Q3. Get the report](/reports/primary-sources-q3-2026)  [](/)  [Log in](https://app.peec.ai/)  [Sign up](https://app.peec.ai/)  [](/)  [Log in](https://app.peec.ai/)  [Sign up](https://app.peec.ai/)  ![](/_next/image?url=%2Fmedia%2F76Z3KgG0HoYiJeQOIuSArb9kw.pn",
+        "custom_id": "peec.ai",
+        "url": "https://peec.ai"
+      },
+      {
+        "retrieve_id": "7xkefgd4zj7x_priceshape.com",
+        "size_exceeded": false,
+        "content_source": "inline",
+        "markdown_chars": 26212,
+        "markdown_preview": "PriceShape - Leading Pricing Tool for Retailers & Brands                                                                                      [![PriceShape logo dark](https://priceshape.com/wp-content/uploads/2025/09/PriceShape_dark.svg)](https://priceshape.com)  [Login](https://app.priceshape.io/)  [Free trial](https://priceshape.com/signup/get-started)  *   [![English](https://priceshape.com/wp-",
+        "custom_id": "priceshape.com",
+        "url": "https://priceshape.com"
+      },
+      {
+        "retrieve_id": "7xkefgd4zj7x_sitefire.ai",
+        "size_exceeded": false,
+        "content_source": "inline",
+        "markdown_chars": 12324,
+        "markdown_preview": "Sitefire - AI Search Analytics and Agentic Actions  ![](/images/hero/fiery-plate.webp)  [](/)  [Log in](https://app.sitefire.ai/sign-in)[Book a demo](https://pulse.cal.com/sitefire/intro?analytics_consent=denied&marketing_consent=denied)  [New:Make your website agent-ready![](/images/hero/agent-dots.png)](/agentic-experience/insurance)  AI Search Analytics and Agentic Actions =====================",
+        "custom_id": "sitefire.ai",
+        "url": "https://sitefire.ai"
+      }
+    ],
+    "failed_dead_letter": []
+  }
+}

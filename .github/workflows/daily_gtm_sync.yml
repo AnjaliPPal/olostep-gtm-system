@@ -1,0 +1,29 @@
+name: Daily Olostep GTM CRM Sync
+
+on:
+  schedule:
+    # Runs daily at 08:00 UTC (1:30 PM IST)
+    - cron: "0 8 * * *"
+  workflow_dispatch: # Allows manual 1-click trigger in GitHub UI
+
+jobs:
+  sync-supabase-to-hubspot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install minimal dependencies
+        run: pip install requests python-dotenv
+
+      - name: Sync cooldown-cleared Tier 1 accounts (Supabase -> HubSpot)
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          HUBSPOT_ACCESS_TOKEN: ${{ secrets.HUBSPOT_ACCESS_TOKEN }}
+        run: python scripts/hubspot_sync.py
