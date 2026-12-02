@@ -1,0 +1,101 @@
+{
+  "generated_at_utc": "2026-12-02T21:07:40.948666+00:00",
+  "draft_only_never_sent": true,
+  "excluded_domains_checked": 15,
+  "passed_count": 4,
+  "rejected_count": 2,
+  "passed_drafts": [
+    {
+      "draft_id": "comp_ai_email_1",
+      "touch_number": 1,
+      "company_name": "Comp AI",
+      "clean_domain": "trycomp.ai",
+      "recipient": "lewis@trycomp.ai",
+      "subject": "firecrawl in comp",
+      "body": "Hi Lewis,\n\nWas browsing Comp's open-source repo and spotted Firecrawl. Curious if vendor trust pages ever return blanks or 403s on it, or if it's holding up fine.\n\nWe built Olostep so failed scrapes cost nothing. Happy to test a few tough URLs for your team anytime.\n\n[Sender]",
+      "can_spam_footer": "[Physical Mailing Address] | Reply \"stop\" to opt out.",
+      "signal_url": "https://www.trycomp.ai/press/series-a",
+      "expected": "PASS"
+    },
+    {
+      "draft_id": "comp_ai_email_2_flip",
+      "touch_number": 2,
+      "company_name": "Comp AI",
+      "clean_domain": "trycomp.ai",
+      "recipient": "lewis@trycomp.ai",
+      "subject": "Re: firecrawl in comp",
+      "body": "Hi Lewis,\n\nOne last note on the cost side: at 1M pages/mo, Olostep is $399/mo vs. Firecrawl's $749/mo list, with 0 credits on failed scrapes.\n\nWorth forwarding to whoever owns your crawler? Won't clog your inbox after this promise :) Great connecting with you nevertheless.\n\n[Sender]",
+      "can_spam_footer": "[Physical Mailing Address] | Reply \"stop\" to opt out.",
+      "signal_url": "https://www.olostep.com/pricing",
+      "expected": "PASS"
+    },
+    {
+      "draft_id": "unvelar_email_1",
+      "touch_number": 1,
+      "company_name": "Unvelar",
+      "clean_domain": "unvelar.com",
+      "recipient": "riccardo.sibani@unvelar.com",
+      "subject": "dhgate scraping",
+      "body": "Hi Riccardo,\n\nSaw Unvelar covers 250+ marketplaces on fixed monthly plans. Curious if blocked DHgate or Goofish pages mess with your proxy margins, or if your setup handles them fine.\n\nWe built Olostep so failed scrapes cost nothing. Happy to run a few tough listings for your team to compare.\n\n[Sender]",
+      "can_spam_footer": "[Physical Mailing Address] | Reply \"stop\" to opt out.",
+      "signal_url": "https://dealroom.co/news/176097-unvelar-lands-backing-from-the-legaltech-fund-for-ai-anti-counterfeiting/",
+      "expected": "PASS"
+    },
+    {
+      "draft_id": "daptic_email_1",
+      "touch_number": 1,
+      "company_name": "Daptic",
+      "clean_domain": "daptic.com",
+      "recipient": "baptiste@daptic.com",
+      "subject": "scraping gov compliance docs",
+      "body": "Hi Baptiste,\n\nSaw Daptic's $15M Series A news. Curious if pulling long government compliance docs is smooth on your current stack, or if timeouts and JS pages get noisy.\n\nWe built Olostep so failed scrapes cost nothing. Happy to test a few tough gov URLs for your team to compare.\n\n[Sender]",
+      "can_spam_footer": "[Physical Mailing Address] | Reply \"stop\" to opt out.",
+      "signal_url": "https://www.finsmes.com/2026/10/daptic-raises-15m-in-series-a-funding.html",
+      "expected": "PASS"
+    }
+  ],
+  "rejected_break_tests": [
+    {
+      "draft_id": "breaktest_excluded_customer",
+      "touch_number": 1,
+      "company_name": "Gumloop",
+      "clean_domain": "gumloop.com",
+      "recipient": "founder@gumloop.com",
+      "subject": "web scraping",
+      "body": "Hi, saw you run web agents. Want to test Olostep on a few URLs?",
+      "can_spam_footer": "[Physical Mailing Address] | Reply \"stop\" to opt out.",
+      "signal_url": "https://gumloop.com",
+      "expected": "FAIL",
+      "qc_errors": [
+        "EXCLUDED_CUSTOMER: 'gumloop.com' is on Olostep's hard exclusion list."
+      ]
+    },
+    {
+      "draft_id": "breaktest_bad_ai_slop",
+      "touch_number": 1,
+      "company_name": "Daptic",
+      "clean_domain": "daptic.com",
+      "recipient": "baptiste@daptic.com",
+      "subject": "Revolutionize your scraping stack!",
+      "body": "Hi Baptiste, I hope this email finds you well! Congrats to DiploAI \u2014 check out https://www.olostep.com to leverage our cutting-edge API and grab 15 minutes for a quick call this week.",
+      "can_spam_footer": "",
+      "signal_url": "",
+      "expected": "FAIL",
+      "qc_errors": [
+        "SUBJECT_SPAM_PUNCTUATION: Exclamation mark banned in subject line.",
+        "AI_TELL_EM_DASH: Em-dash found in body (write plain human sentences).",
+        "BANNED_PHRASE: Found 'quick call'.",
+        "BANNED_PHRASE: Found '15 minutes'.",
+        "BANNED_PHRASE: Found 'hope this email finds you'.",
+        "BANNED_PHRASE: Found 'leverage'.",
+        "BANNED_PHRASE: Found 'revolutionize'.",
+        "BANNED_PHRASE: Found 'cutting-edge'.",
+        "LINK_IN_EMAIL_1: Remove URLs from Email 1 body to protect Primary Inbox placement.",
+        "MISSING_OPTOUT: Footer must include a plain-text opt-out ('Reply stop').",
+        "MISSING_ADDRESS: Footer must include physical mailing address.",
+        "MISSING_PROVENANCE: Every draft must cite a verified https:// signal_url.",
+        "STALE_ENTITY_DETECTED: Found outdated pre-rebrand name 'diploai' for daptic.com."
+      ]
+    }
+  ]
+}

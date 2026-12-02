@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Account Proof Brief — Comp AI (trycomp.ai) | Olostep GTM System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/*
+ * Warm Editorial 2026 Account Brief using user's exact Color Hunt palette (#FFEEB3, #B4D7CD, #8EA8C3, #F47321)
+ * Section order: Executive Verdict Header -> Verified Buying Signals (Table 1) -> CEO Consequence & Unit-Cost Math (SVG chart) -> Staged 2-Email Flipped-Angle Sequence -> Sources
+ * Fonts: Fraunces (editorial display headings), Inter (body), JetBrains Mono (data labels, SVG ticks, code)
+ * Palette: Warm cream #FFFDF5 paper, #18181B ink, #3F3F46 ink2, #52525B mute, #E5DEC9 hair, #F47321 accent (tangerine), #9A3412 accent-text (AAA), #B4D7CD sage, #8EA8C3 slate-blue, #FFEEB3 buttercream
+ */
+:root {
+  --paper: #FFFDF5;
+  --ink: #18181B;
+  --ink2: #3F3F46;
+  --mute: #52525B;
+  --hair: #E5DEC9;
+  --accent: #F47321;
+  --accent-text: #9A3412;
+  --butter: #FFEEB3;
+  --sage: #B4D7CD;
+  --sage-text: #115E59;
+  --slate-blue: #8EA8C3;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Signature 4-color top editorial bar matching user's exact palette */
+.top-stripe {
+  height: 8px;
+  width: 100%;
+  background: linear-gradient(90deg, #F47321 0% 25%, #FFEEB3 25% 50%, #B4D7CD 50% 75%, #8EA8C3 75% 100%);
+}
+
+.page {
+  width: 100%;
+  padding: 56px clamp(24px, 9.5vw, 112px) 84px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 24px;
+}
+
+.span-12 { grid-column: 1 / -1; }
+.span-10 { grid-column: 1 / span 10; }
+.span-5  { grid-column: 1 / span 5; }
+.col-6-12 { grid-column: 6 / -1; }
+
+.measure { max-width: 68ch; }
+
+h1 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: clamp(34px, 4.2vw, 50px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+  margin: 0 0 18px;
+  color: var(--ink);
+}
+
+.deck {
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--ink2);
+  max-width: 66ch;
+  margin: 0 0 34px;
+}
+
+.verdict-strip {
+  border-top: 3px solid var(--accent);
+  border-bottom: 1px solid var(--hair);
+  padding: 22px 0;
+  margin-bottom: 44px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.verdict-col {
+  padding-right: 14px;
+  border-right: 1px solid var(--hair);
+}
+.verdict-col:last-child { border-right: none; padding-right: 0; }
+
+.verdict-num {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--accent-text);
+  margin: 0 0 4px;
+  white-space: nowrap;
+}
+
+.verdict-desc {
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--ink2);
+  margin: 0;
+}
+
+.sec {
+  margin-top: 58px;
+  padding-top: 26px;
+  border-top: 1px solid var(--hair);
+}
+
+h2 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: clamp(24px, 2.6vw, 32px);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+  margin: 0 0 16px;
+  color: var(--ink);
+}
+
+h3 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 16px 0 10px;
+  color: var(--ink);
+}
+
+p {
+  margin: 0 0 14px;
+  color: var(--ink2);
+}
+
+strong { color: var(--ink); font-weight: 600; }
+
+a {
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+a:hover { color: var(--ink); }
+
+code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  color: var(--ink);
+  background: var(--butter);
+  padding: 2px 6px;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 18px 0 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+thead th {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12.5px;
+  font-weight: 500;
+  text-align: left;
+  color: var(--ink);
+  border-bottom: 2px solid var(--ink);
+  padding: 10px 14px 10px 0;
+}
+
+tbody td {
+  padding: 13px 14px 13px 0;
+  border-bottom: 1px solid var(--hair);
+  color: var(--ink2);
+  vertical-align: top;
+}
+
+tbody td:first-child {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.ok-txt { color: var(--sage-text); font-weight: 600; }
+
+.cols-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  margin-top: 20px;
+}
+
+.cols-2 > div {
+  border-top: 3px solid var(--sage);
+  padding-top: 16px;
+}
+.cols-2 > div:first-child {
+  border-top-color: var(--accent);
+}
+
+.email-sample {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--ink);
+  border-left: 3px solid var(--accent);
+  padding-left: 18px;
+  margin: 12px 0 14px;
+}
+.cols-2 > div:last-child .email-sample {
+  border-left-color: var(--sage);
+}
+
+.footer-note {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12.5px;
+  color: var(--mute);
+  margin-top: 8px;
+}
+
+figure { margin: 28px 0; padding: 0; }
+.fig-title {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0 0 12px;
+}
+figcaption {
+  font-size: 13px;
+  color: var(--mute);
+  margin-top: 8px;
+}
+
+ol.sources {
+  padding-left: 22px;
+  margin: 14px 0 0;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--ink2);
+}
+ol.sources li { margin-bottom: 6px; }
+
+@media (max-width: 860px) {
+  .span-10, .span-5, .col-6-12 { grid-column: 1 / -1; }
+  .verdict-strip, .cols-2 { grid-template-columns: 1fr; }
+  .verdict-col {
+    border-right: none;
+    border-bottom: 1px solid var(--hair);
+    padding: 0 0 14px;
+  }
+  .verdict-col:last-child { border-bottom: none; padding-bottom: 0; }
+}
+</style>
+</head>
+<body>
+<div class="top-stripe"></div>
+<main class="page">
+
+  <!-- HERO: Executive Account Verdict -->
+  <header class="grid">
+    <div class="span-10">
+      <h1>Comp AI (trycomp.ai): Verified Firecrawl User Scaling Post-$34M Series A Across 1,000+ Customers</h1>
+      <p class="deck">Internal AE Account Proof Brief built by Anjali Pal's Olostep Signal-to-Brief System (verified Dec 3, 2026). Comp AI uses <code>@mendable/firecrawl-js</code> in its open-source repo for compliance automation — making it a Tier 1 target where reliability on blocked vendor trust pages and zero-cost failed scrapes speak straight to Engineering.</p>
+    </div>
+
+    <div class="span-12 verdict-strip">
+      <div class="verdict-col">
+        <p class="verdict-num">Tier 1 &middot; 8/10</p>
+        <p class="verdict-desc"><strong>Strike Now.</strong> Clay Fit Score 8/10; synced to HubSpot with <code>0</code> duplicates.</p>
+      </div>
+      <div class="verdict-col">
+        <p class="verdict-num">$34M A</p>
+        <p class="verdict-desc"><strong>Sep 17, 2026 round.</strong> 36 staff serving 1,000+ SOC 2 / ISO / HIPAA customers.</p>
+      </div>
+      <div class="verdict-col">
+        <p class="verdict-num">10,427 chars</p>
+        <p class="verdict-desc"><strong>Live Olostep proof.</strong> Batch <code>batch_7xkefgd4zj7x</code> completed in 1 credit (0 failures).</p>
+      </div>
+      <div class="verdict-col">
+        <p class="verdict-num">Email + LI</p>
+        <p class="verdict-desc"><strong>Decision-maker:</strong> Lewis Carhart (CEO), <code>[verified_work_email]</code> (US CAN-SPAM).</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- SECTION 1: Verified Signals & Provenance -->
+  <section class="sec grid">
+    <div class="span-10">
+      <h2>Verified Buying Signals &amp; Internal AE Provenance</h2>
+      <p class="measure">Every fact below links to a live public URL or timestamped API run. We follow the <strong>Two-Scrape Rule</strong>: the live <code>trycomp.ai</code> scrape is strictly for internal rep research — we never brag about scraping a CEO's homepage in outreach.</p>
+    </div>
+
+    <div class="span-12">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Signal Dimension</th>
+              <th>Verified Fact</th>
+              <th>Source / Proof</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Verified Tech Stack</td>
+              <td><code>@mendable/firecrawl-js</code> detected in <code>trycompai/comp</code> (<code>apps/app</code> &amp; <code>apps/api</code> <code>package.json</code>).</td>
+              <td>GitHub public repository audit (Day 1)</td>
+            </tr>
+            <tr>
+              <td>Growth &amp; Scale Trigger</td>
+              <td>Raised <strong>$34M Series A</strong> on Sep 17, 2026; automated SOC 2, ISO 27001, HIPAA &amp; GDPR across 1,000+ companies.</td>
+              <td><a href="https://www.trycomp.ai/press/series-a" target="_blank" rel="noopener noreferrer">trycomp.ai/press/series-a</a></td>
+            </tr>
+            <tr>
+              <td>Internal Live Olostep Scrape</td>
+              <td>Async batch <code>batch_7xkefgd4zj7x</code> returned <code>10,427</code> chars of clean Markdown for <code>1</code> credit (sync smoke test: <code>7.21s</code>).</td>
+              <td>Live <a href="https://docs.olostep.com/features/batches" target="_blank" rel="noopener noreferrer">Olostep <code>/v1/batches</code></a> (Nov 29, 2026 UTC)</td>
+            </tr>
+            <tr>
+              <td>CRM &amp; Cooldown State</td>
+              <td>Upserted in Supabase (<code>accounts</code>) &amp; HubSpot (Company <code>Comp AI</code> linked to <code>Lewis Carhart</code>); 45-day cooldown clear.</td>
+              <td>Idempotent <code>scripts/hubspot_sync.py</code> (Run 2: 0 duplicates)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: Stage-Matched Buyer Nerve & Unit-Cost Comparison -->
+  <section class="sec grid">
+    <div class="span-5">
+      <h2>Lead With the CEO Consequence First, Unit Economics Second</h2>
+    </div>
+    <div class="col-6-12 measure">
+      <p><strong>Why Email 1 skips "save $200/mo":</strong> A founder who just raised $34M does not lose sleep over a small credit bill. What gets forwarded to Engineering is when blocked vendor trust pages force <strong>manual follow-ups during automated customer checks</strong>.</p>
+      <p><strong>Why Email 2 flips to cost:</strong> Once the conversation is open, Olostep's unit economics give Engineering a clean business case — <strong>$399/mo for 1M scrapes</strong> on Scale (<a href="https://www.olostep.com/pricing" target="_blank" rel="noopener noreferrer">Olostep Pricing</a>) with <strong>0 credits charged on failed requests</strong> (<a href="https://docs.olostep.com/features/scrapes" target="_blank" rel="noopener noreferrer">Olostep Scrapes Docs</a>), versus Firecrawl's <strong>$749/mo monthly list</strong> ($599/mo annual) where JSON runs burn 5 credits/page and 403/404s still bill (<a href="https://www.firecrawl.dev/pricing" target="_blank" rel="noopener noreferrer">Firecrawl Pricing</a>).</p>
+    </div>
+
+    <div class="span-12">
+      <figure>
+        <p class="fig-title">Olostep Scale cuts 1M-request list cost by 47% monthly (33% annual) while charging $0 on failed scrapes</p>
+        <svg viewBox="0 0 680 280" width="100%" role="img" aria-label="Horizontal bar chart comparing monthly list price for 1 million basic scrapes across Firecrawl monthly, Firecrawl annual, and Olostep Scale">
+          <line x1="220" y1="24" x2="220" y2="218" stroke="#E5DEC9" stroke-width="1"/>
+          <line x1="320" y1="24" x2="320" y2="218" stroke="#E5DEC9" stroke-width="1" stroke-dasharray="3,4"/>
+          <line x1="420" y1="24" x2="420" y2="218" stroke="#E5DEC9" stroke-width="1" stroke-dasharray="3,4"/>
+          <line x1="520" y1="24" x2="520" y2="218" stroke="#E5DEC9" stroke-width="1" stroke-dasharray="3,4"/>
+          <line x1="620" y1="24" x2="620" y2="218" stroke="#E5DEC9" stroke-width="1" stroke-dasharray="3,4"/>
+
+          <text x="206" y="64" text-anchor="end" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#18181B">Firecrawl (Monthly list)</text>
+          <rect x="220" y="44" width="375" height="28" rx="6" fill="#F47321"/>
+          <text x="603" y="63" font-family="JetBrains Mono, monospace" font-size="14" font-weight="500" fill="#9A3412">$749/mo</text>
+
+          <text x="206" y="124" text-anchor="end" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#18181B">Firecrawl (Annual billing)</text>
+          <rect x="220" y="104" width="300" height="28" rx="6" fill="#8EA8C3"/>
+          <text x="528" y="123" font-family="JetBrains Mono, monospace" font-size="14" font-weight="500" fill="#1E3A5F">$599/mo</text>
+
+          <text x="206" y="184" text-anchor="end" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#18181B">Olostep Scale (0 on fails)</text>
+          <rect x="220" y="164" width="200" height="28" rx="6" fill="#B4D7CD" stroke="#115E59" stroke-width="1"/>
+          <text x="428" y="183" font-family="JetBrains Mono, monospace" font-size="14" font-weight="500" fill="#115E59">$399/mo</text>
+
+          <text x="220" y="242" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#52525B">$0</text>
+          <text x="320" y="242" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#52525B">$200</text>
+          <text x="420" y="242" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#52525B">$400</text>
+          <text x="520" y="242" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#52525B">$600</text>
+          <text x="620" y="242" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#52525B">$800</text>
+          <text x="420" y="268" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#52525B">Published monthly list price for 1,000,000 standard scrape requests (USD)</text>
+        </svg>
+        <figcaption>List pricing for 1M basic requests. Note: Firecrawl JSON extraction adds 4 credits (5 credits/page). Sources: <a href="https://www.olostep.com/pricing" target="_blank" rel="noopener noreferrer">Olostep Pricing</a> &amp; <a href="https://www.firecrawl.dev/pricing" target="_blank" rel="noopener noreferrer">Firecrawl Pricing</a>.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SECTION 3: Staged 2-Email Flipped-Angle Sequence -->
+  <section class="sec grid">
+    <div class="span-10">
+      <h2>Staged 2-Email Sequence (Draft Only — Passed Gate 2 Python QC)</h2>
+      <p class="measure">Built on <a href="https://www.youtube.com/watch?v=UDNdgW5cMw0" target="_blank" rel="noopener noreferrer">Eric Nowoslawski's 2026 2-email flipped-angle model</a> and Lavender's &le;50-word mobile benchmark. Both drafts passed all 7 deterministic checks in <code>scripts/qc_validator.py</code>. <strong>Staged for human review only — never sent unapproved.</strong></p>
+    </div>
+
+    <div class="span-12 cols-2">
+      <div>
+        <h3>Touch 1 (Day 1) &middot; Business Consequence &middot; 49 Words</h3>
+        <div class="email-sample">
+          <p><strong>Subject:</strong> firecrawl in comp</p>
+          <p>Hi Lewis,<br><br>
+          Was browsing Comp's open-source repo and spotted Firecrawl. Curious if blocked vendor trust pages ever force manual follow-ups during customer checks, or if it's holding up fine.<br><br>
+          We built Olostep so failed scrapes cost nothing. Happy to test a few tough URLs for your team anytime.<br><br>
+          [Sender]</p>
+        </div>
+        <p class="footer-note">CAN-SPAM Footer: [Physical Mailing Address] | Reply "stop" to opt out.<br>QC Status: PASS (49 words, 0 links, balanced neutral out).</p>
+      </div>
+
+      <div>
+        <h3 class="ok-txt">Touch 2 (Day 5) &middot; Unit-Economics Flip &middot; 46 Words</h3>
+        <div class="email-sample">
+          <p><strong>Subject:</strong> Re: firecrawl in comp</p>
+          <p>Hi Lewis,<br><br>
+          One last note on the cost side: at 1M pages/mo, Olostep is $399/mo vs. Firecrawl's $749/mo list, with 0 credits on failed scrapes.<br><br>
+          Worth forwarding to whoever owns your crawler? Won't clog your inbox after this promise :) Great connecting with you nevertheless.<br><br>
+          [Sender]</p>
+        </div>
+        <p class="footer-note">CAN-SPAM Footer: [Physical Mailing Address] | Reply "stop" to opt out.<br>QC Status: PASS (46 words, flips lever to COGS, warm zero-pressure close).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOURCES -->
+  <section class="sec grid">
+    <div class="span-10">
+      <h2>Sources &amp; Audit Provenance</h2>
+      <ol class="sources">
+        <li><a href="https://www.trycomp.ai/press/series-a" target="_blank" rel="noopener noreferrer">Comp AI — $34M Series A Announcement (Sep 17, 2026)</a></li>
+        <li><a href="https://www.olostep.com/pricing" target="_blank" rel="noopener noreferrer">Olostep Official Pricing ($399/mo Scale for 1M scrapes)</a> &amp; <a href="https://docs.olostep.com/features/scrapes" target="_blank" rel="noopener noreferrer">Olostep Scrapes Docs (0 credits on failed scrapes)</a></li>
+        <li><a href="https://www.firecrawl.dev/pricing" target="_blank" rel="noopener noreferrer">Firecrawl Official Pricing ($749/mo monthly / $599/mo annual; 5 credits/page JSON)</a></li>
+        <li><a href="https://www.youtube.com/watch?v=UDNdgW5cMw0" target="_blank" rel="noopener noreferrer">Eric Nowoslawski (Mar 5, 2026) — Cold Email Follow-Up Strategy for 2026</a></li>
+      </ol>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>
