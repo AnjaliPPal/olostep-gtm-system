@@ -1,3 +1,4 @@
+<img width="1280" height="640" alt="gif" src="https://github.com/user-attachments/assets/dc6883fe-7c87-4501-8638-6b792281590b" />
 # Olostep Signal-to-Brief GTM System
 
 Hi! I'm **Anjali Pal** (5.5 yrs software engineer). Instead of sending a resume for Olostep's GTM Engineer role, I built a small, working lead system on top of **Olostep's live API**.
